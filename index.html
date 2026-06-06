@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        background: #222;
+        color: #fff;
+
+        font-family: sans-serif;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        letter-spacing: -1px;
+      }
+      .title {
+        font-size: 35px;
+        font-weight: bold;
+      }
+      .contentForm:hover {
+        border: 2px solid #fff;
+        background: #ffffff29;
+        cursor: text;
+      }
+      .contentForm {
+        background: #333;
+        border-radius: 4px;
+
+        padding: 16px;
+        width: 730px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        margin-bottom: 30px;
+      }
+      .input {
+        background: none;
+        border: none;
+        width: 582.833px;
+        padding: 8px;
+
+        color: #ddd;
+        font-size: 16px;
+        /* color: #6d6d6d; */
+      }
+      .input:focus {
+        outline: none;
+      }
+      .input::placeholder {
+        opacity: 0;
+      }
+      .input:focus::placeholder {
+        opacity: 1;
+      }
+      .btn {
+        background: none;
+        border: none;
+        font-size: 20px;
+        width: 30px;
+      }
+      .desc {
+        font-size: 15px;
+      }
+      .card2 {
+        width: 730px;
+      }
+      ul {
+        margin-left: -40px;
+        text-align: start;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+      ul li {
+        list-style: none;
+        width: 700px;
+        padding: 30px;
+
+        background: #444;
+        border-radius: 10px;
+      }
+      @media (max-width: 768px) {
+        .title {
+          font-size: 28px;
+        }
+
+        .contentForm {
+          width: 90%;
+          padding: 12px;
+        }
+
+        .input {
+          width: 100%;
+          font-size: 15px;
+        }
+
+        .card2 {
+          width: 90%;
+        }
+
+        ul {
+          margin-left: 0;
+          padding: 0;
+        }
+
+        ul li {
+          width: 340px;
+          padding: 20px;
+          box-sizing: border-box;
+        }
+      }
+      @media (max-width: 480px) {
+        .title {
+          font-size: 24px;
+        }
+
+        .contentForm {
+          width: 95%;
+          padding: 10px;
+        }
+
+        .input {
+          font-size: 14px;
+        }
+
+        .btn {
+          font-size: 18px;
+        }
+
+        .card2 {
+          width: 95%;
+        }
+
+        ul li {
+          padding: 15px;
+          font-size: 14px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1 class="title">📋 My tasks</h1>
+      <div class="contentForm">
+        <label class="label" for="">➕ Add a task</label>
+        <input class="input" type="text" placeholder="Try typing 'Buy milk" />
+        <button class="btn">➡️</button>
+      </div>
+      <p class="desc">No tasks defined</p>
+    </div>
+    <ul></ul>
+
+    <!-- JS -->
+    <script src="./app.js"></script>
+  </body>
+</html>
